@@ -9,5 +9,5 @@
 [회원탈퇴](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4)  
 [로그인](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)         
 [프로필 수정](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)      
-[프로필 이미지 업로드](7)   
+[프로필 이미지 업로드](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C)   
 
