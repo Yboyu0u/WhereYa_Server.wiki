@@ -1,6 +1,5 @@
 
-## Base URL
-[ec2-3-34-181-223.ap-northeast-2.compute.amazonaws.com](ec2-3-34-181-223.ap-northeast-2.compute.amazonaws.com)  
+## Base URL  
 
 ## User
 [아이디 중복 체크](1)      
