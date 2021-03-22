@@ -13,3 +13,14 @@ ec2-15-165-205-7.ap-northeast-2.compute.amazonaws.com
 [프로필 이미지 업로드](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C)   
 [프로필 이미지 조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A1%B0%ED%9A%8C)  
 
+# Friend
+[친구추가](1)  
+[친구삭제](2)  
+[친구목록조회](3)  
+
+# Appointment
+[약속만들기](1)  
+[약속삭제](2)  
+[약속목록조회](3)  
+  
+
