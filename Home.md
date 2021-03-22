@@ -15,7 +15,7 @@ ec2-15-165-205-7.ap-northeast-2.compute.amazonaws.com
 
 ## Friend
 [친구추가](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EC%B6%94%EA%B0%80)  
-[친구삭제](2)  
+[친구삭제](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EC%82%AD%EC%A0%9C)  
 [친구목록조회](3)  
 [즐겨찾기](4)        
 
