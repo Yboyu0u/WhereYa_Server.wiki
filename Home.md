@@ -20,7 +20,7 @@ ec2-15-165-205-7.ap-northeast-2.compute.amazonaws.com
 [즐겨찾기](4)        
 
 ## Appointment
-[약속만들기](1)  
+[약속추가](1)  
 [약속수정](2)  
 [약속삭제](2)  
 [약속목록조회](3)  
