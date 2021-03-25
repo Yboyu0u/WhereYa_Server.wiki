@@ -22,7 +22,7 @@ ec2-15-165-205-7.ap-northeast-2.compute.amazonaws.com
 ## Appointment
 [약속추가](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EC%B6%94%EA%B0%80)  
 [약속수정](2)  
-[약속삭제](2)  
+[약속삭제](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EC%82%AD%EC%A0%9C)  
 [약속목록조회](3)  
   
 
