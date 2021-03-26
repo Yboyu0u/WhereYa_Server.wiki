@@ -17,7 +17,7 @@ ec2-15-165-205-7.ap-northeast-2.compute.amazonaws.com
 [친구추가](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EC%B6%94%EA%B0%80)  
 [친구삭제](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EC%82%AD%EC%A0%9C)  
 [친구목록조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C)  
-[즐겨찾기](4)        
+[즐겨찾기](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0)        
 
 ## Appointment
 [약속추가](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EC%B6%94%EA%B0%80)  
