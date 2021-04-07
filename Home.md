@@ -16,15 +16,15 @@ ec2-15-165-205-7.ap-northeast-2.compute.amazonaws.com
 ## Friend
 [친구추가](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EC%B6%94%EA%B0%80)  
 [친구삭제](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EC%82%AD%EC%A0%9C)  
-[친구목록조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C)  
+[친구목록 조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%B9%9C%EA%B5%AC%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C)  
 [즐겨찾기](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0)        
 
 ## Appointment
 [약속추가](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EC%B6%94%EA%B0%80)  
 [약속수정](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EC%88%98%EC%A0%95)  
 [약속삭제](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EC%82%AD%EC%A0%9C)  
-[약속목록조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C)  
-[날짜별약속목록조회](1)      
-[약속상세정보조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4%EC%A1%B0%ED%9A%8C)  
+[약속목록 조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C)  
+[날짜별 약속목록 조회](1)      
+[약속상세정보 조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EC%95%BD%EC%86%8D%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4%EC%A1%B0%ED%9A%8C)  
   
 
