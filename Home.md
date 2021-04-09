@@ -29,6 +29,6 @@ ec2-15-165-205-7.ap-northeast-2.compute.amazonaws.com
   
 
 ## MainPage  
-[곧 다가올 약속 조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EA%B3%A7-%EB%8B%A4%EA%B0%80%EC%98%AC-%EC%95%BD%EC%86%8D%EC%A1%B0%ED%9A%8C)    
+[가장 빨리 다가올 약속 조회](https://github.com/Yboyu0u/WhereYouAt_API/wiki/%EA%B3%A7-%EB%8B%A4%EA%B0%80%EC%98%AC-%EC%95%BD%EC%86%8D%EC%A1%B0%ED%9A%8C)    
 ...    
 
