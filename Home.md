@@ -32,6 +32,6 @@
 [지난 약속 전체 조회](https://github.com/Yboyu0u/WhereYa_Server/wiki/%EC%A7%80%EB%82%9C-%EC%95%BD%EC%86%8D-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)  
 
 ## Room  
-[위치추적](1)   
+[친구들 위치추적](1)   
 
 
