@@ -33,5 +33,5 @@
 
 ## Room  
 [친구들 위치추적](https://github.com/Yboyu0u/WhereYa_Server/wiki/%EC%B9%9C%EA%B5%AC%EB%93%A4-%EC%9C%84%EC%B9%98%EC%B6%94%EC%A0%81)     
-
+...
 
